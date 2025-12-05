@@ -1,0 +1,6 @@
+[theme]
+base = "light"
+primaryColor = "#FDB913"             # gold accents (buttons, sliders, focus)
+secondaryBackgroundColor = "#512888" # sidebar purple
+textColor = "#1A1A1A"                # main content text
+font = "sans serif"

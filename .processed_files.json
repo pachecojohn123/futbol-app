@@ -1,0 +1,146 @@
+{
+  "training/10_13_Training.csv": {
+    "mtime": 1760480178.1882894,
+    "size": 1942,
+    "sha1": "2d273cb057c8d5e629cab1b50e96fd3e316e4ff1",
+    "processed_at": 1760497268.799179
+  },
+  "training/10_1_Training.csv": {
+    "mtime": 1760111805.2351308,
+    "size": 2017,
+    "sha1": "77a7e08ec060ac11c9097ad31182879d3b7ae86a",
+    "processed_at": 1760497268.79918
+  },
+  "training/10_2_Training.csv": {
+    "mtime": 1760111805.2352724,
+    "size": 1851,
+    "sha1": "3b7c79bd17b5118aeeb0331c8b41781bbce8bd14",
+    "processed_at": 1760497268.799181
+  },
+  "training/10_3_Training.csv": {
+    "mtime": 1760111805.2353742,
+    "size": 1745,
+    "sha1": "cfbd97cf7644a0541d3fb24afe1e824113c55a57",
+    "processed_at": 1760497268.799181
+  },
+  "training/10_6_Training.csv": {
+    "mtime": 1760480178.7793212,
+    "size": 1924,
+    "sha1": "e4e5dcb0bb363e65adef767d899059a7fe425ced",
+    "processed_at": 1760497268.799181
+  },
+  "training/10_7_Training.csv": {
+    "mtime": 1760480178.7796175,
+    "size": 1594,
+    "sha1": "4a8fa8155dec07034fd534d4482db77482af62fd",
+    "processed_at": 1760497268.799181
+  },
+  "training/10_8_Training.csv": {
+    "mtime": 1760480178.77901,
+    "size": 1751,
+    "sha1": "1910b81a2fe484e9d69238627a9f719c4e12de86",
+    "processed_at": 1760497268.7991822
+  },
+  "training/10_9_Training.csv": {
+    "mtime": 1760480178.1884358,
+    "size": 1750,
+    "sha1": "504a0b5c8307508074878326bcdeed36d4f5a6a6",
+    "processed_at": 1760497268.7991822
+  },
+  "training/9_10_Training_.csv": {
+    "mtime": 1758832725.2429318,
+    "size": 2150,
+    "sha1": "dd8ba0ab9afb4bb3a2434b727ae178dcced0f35b",
+    "processed_at": 1760497268.7991831
+  },
+  "training/9_11_Training.csv": {
+    "mtime": 1758832725.2427673,
+    "size": 2004,
+    "sha1": "f7a29e0e4a30255d1af092e6267832327adde7a0",
+    "processed_at": 1760497268.7991831
+  },
+  "training/9_14_Training.csv": {
+    "mtime": 1758832725.243093,
+    "size": 2001,
+    "sha1": "cdb2c27d03e5044861c6cdc6aab0304bac9db290",
+    "processed_at": 1760497268.7991838
+  },
+  "training/9_15_Training.csv": {
+    "mtime": 1758832725.7917361,
+    "size": 2000,
+    "sha1": "e01f44f8d0af6ed90a5af5f24e6ad0cb8cf334aa",
+    "processed_at": 1760497268.7991838
+  },
+  "training/9_18_Training_.csv": {
+    "mtime": 1758832715.6336126,
+    "size": 1388,
+    "sha1": "ec3ad48e8d2050a53a40f4dd837265b6220e2e71",
+    "processed_at": 1760497268.7991838
+  },
+  "training/9_19_Training.csv": {
+    "mtime": 1758832715.6334271,
+    "size": 1999,
+    "sha1": "345a9ad8b593412b67fe8f7c61b1951a9be7ed82",
+    "processed_at": 1760497268.7991848
+  },
+  "training/9_22_Training_.csv": {
+    "mtime": 1759191128.809773,
+    "size": 1963,
+    "sha1": "2f6c5525ace711edbbb89b0f82320a82732a772e",
+    "processed_at": 1760497268.7991848
+  },
+  "training/9_24_Training.csv": {
+    "mtime": 1759191129.746209,
+    "size": 2032,
+    "sha1": "74cfaeb2f57ffb4db87c34f8d5b99f243f98470b",
+    "processed_at": 1760497268.7991848
+  },
+  "training/9_25_Training_.csv": {
+    "mtime": 1759191129.7464018,
+    "size": 1810,
+    "sha1": "def3062936b08a65fce964a25d7006b8b1687b78",
+    "processed_at": 1760497268.799186
+  },
+  "training/9_26_Training.csv": {
+    "mtime": 1759191129.7460136,
+    "size": 1831,
+    "sha1": "7a51a677c663bba8a9138e90b6a3e192e01a00e5",
+    "processed_at": 1760497268.799186
+  },
+  "training/9_8_Training.csv": {
+    "mtime": 1757524974.9148605,
+    "size": 2058,
+    "sha1": "9f23c7479323f60c2a57835994dffd0a8cabbc04",
+    "processed_at": 1760497268.799187
+  },
+  "games/v_Bryant.csv": {
+    "mtime": 1760480178.1880887,
+    "size": 4678,
+    "sha1": "fdd97e51aed82e289c30ce012b0f1ca0f0ea728c",
+    "processed_at": 1760497268.799187
+  },
+  "games/v_Colgate.csv": {
+    "mtime": 1758832715.6337981,
+    "size": 1797,
+    "sha1": "f2efbf335e7e946a6afa1672db05ede67c1dd1dc",
+    "processed_at": 1760497268.799187
+  },
+  "games/v_Marist.csv": {
+    "mtime": 1758832725.7920399,
+    "size": 5193,
+    "sha1": "690b03108359c4687b060cf4266c4120898453af",
+    "processed_at": 1760497268.799188
+  },
+  "games/v_Siena_totals_only.csv": {
+    "mtime": 1759191128.8096569,
+    "size": 1752,
+    "sha1": "aae6336c6366a0c1e0fc9ac89dbea6571625fb7e",
+    "processed_at": 1760497268.799189
+  },
+  "games/v_UNH_total_combined.csv": {
+    "mtime": 1760111802.7659519,
+    "size": 1758,
+    "sha1": "b35661049b95cf4d878dd5bd457cd5994f8c06a3",
+    "processed_at": 1760497268.799189
+  }
+}
